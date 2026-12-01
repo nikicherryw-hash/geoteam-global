@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-01T02:12:24.066552Z",
+  "generated_at": "2026-12-01T22:41:37.938290Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-01",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
+    },
     {
       "title": "EASA published Revision from November 2026 of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification",
       "source": "EASA",
@@ -10,11 +17,25 @@
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and"
     },
     {
+      "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/pres26_e/pr999_569_e.htm"
+    },
+    {
       "title": "Director-General urges members to turn engagement into results ahead of next Ministerial",
       "source": "WTO",
       "country": "UN",
       "date": "2026-11-30",
       "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm"
+    },
+    {
+      "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm"
     },
     {
       "title": "Plastics Dialogue concludes first round of technical discussions after MC14",
@@ -59,32 +80,11 @@
       "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm"
     },
     {
-      "title": "EASA further improves ReFuelEU Aviation reporting with version 3 of the Sustainability Portal",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-11-23",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-further-improves-refueleu-aviation-reporting-version-3-sustainability-portal"
-    },
-    {
-      "title": "Members briefed on food export restrictions history, safeguard mechanism",
+      "title": "Members review trade trends for farm products, agricultural policies, and discuss food security",
       "source": "WTO",
       "country": "UN",
-      "date": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/agng_23nov26_565_e.htm"
-    },
-    {
-      "title": "Trade-facilitating measures help offset rise in new G20 trade restrictions",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/tmg20_23nov26_559_e.htm"
-    },
-    {
-      "title": "EU launches safeguard investigation into certain composite input materials",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-23",
-      "url": "https://www.wto.org/english/news_e/news26_e/safe_eec_23nov26_561_e.htm"
+      "date": "2026-11-24",
+      "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm"
     }
   ]
 }
