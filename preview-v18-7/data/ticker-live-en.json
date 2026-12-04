@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-02T21:36:56.748541Z",
+  "generated_at": "2026-12-04T01:07:47.741491Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "EASA launches passenger survey on Ethics in AI for aviation",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-03",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-launches-passenger-survey-ethics-ai-aviation"
+    },
     {
       "title": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
       "source": "European Commission",
@@ -59,6 +66,13 @@
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-pro-homepage-discover-breadth-easas-work"
     },
     {
+      "title": "Joint symposium explores enabling ecosystems for health products manufacturing",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-11-25",
+      "url": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm"
+    },
+    {
       "title": "Services domestic regulation disciplines enter into force for Kazakhstan",
       "source": "WTO",
       "country": "UN",
@@ -71,20 +85,6 @@
       "country": "EU",
       "date": "2026-11-24",
       "url": "https://taxation-customs.ec.europa.eu/news/publication-mind-gap-communication-2026-11-24_en"
-    },
-    {
-      "title": "Brazil requests dispute panel regarding additional duties imposed by the United States",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-24",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_24nov26_563_e.htm"
-    },
-    {
-      "title": "Members review trade trends for farm products, agricultural policies, and discuss food security",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-24",
-      "url": "https://www.wto.org/english/news_e/news26_e/agri_24nov26_571_e.htm"
     }
   ]
 }
