@@ -1,7 +1,28 @@
 {
-  "generated_at": "2026-12-07T08:19:35.210071Z",
+  "generated_at": "2026-12-08T02:03:54.924862Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "EASA and EUROCONTROL publish an updated assessment of gate-to-gate CO2 emissions in a joint report",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-07",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-and-eurocontrol-publish-updated-assessment-gate-gate-co2-emissions-joint-report"
+    },
+    {
+      "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-07",
+      "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm"
+    },
+    {
+      "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-04",
+      "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm"
+    },
     {
       "title": "EASA launches passenger survey on Ethics in AI for aviation",
       "source": "EASA",
@@ -24,6 +45,13 @@
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and"
     },
     {
+      "title": "WTO members congratulate Lao PDR on graduating from LDC status",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-11-30",
+      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm"
+    },
+    {
       "title": "Germany contributes EUR 150,000 to promote safe agricultural trade in developing countries",
       "source": "WTO",
       "country": "UN",
@@ -36,13 +64,6 @@
       "country": "UN",
       "date": "2026-11-30",
       "url": "https://www.wto.org/english/news_e/news26_e/tnc_30nov26_570_e.htm"
-    },
-    {
-      "title": "WTO members congratulate Lao PDR on graduating from LDC status",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-30",
-      "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm"
     },
     {
       "title": "Plastics Dialogue concludes first round of technical discussions after MC14",
@@ -64,27 +85,6 @@
       "country": "EU",
       "date": "2026-11-25",
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-pro-homepage-discover-breadth-easas-work"
-    },
-    {
-      "title": "Joint symposium explores enabling ecosystems for health products manufacturing",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-25",
-      "url": "https://www.wto.org/english/news_e/news26_e/heal_25nov26_573_e.htm"
-    },
-    {
-      "title": "Services domestic regulation disciplines enter into force for Kazakhstan",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-11-25",
-      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_25nov26_566_e.htm"
-    },
-    {
-      "title": "Publication of the Mind the Gap Communication",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-11-24",
-      "url": "https://taxation-customs.ec.europa.eu/news/publication-mind-gap-communication-2026-11-24_en"
     }
   ]
 }
