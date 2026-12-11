@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-10T08:51:11.831963Z",
+  "generated_at": "2026-12-11T05:54:16.437674Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "Norway and Iceland sign agreement to join CBAM Common Central Platform procurement arrangement",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-10",
+      "url": "https://taxation-customs.ec.europa.eu/news/norway-and-iceland-sign-agreement-join-cbam-common-central-platform-procurement-arrangement-2026-12-10_en"
+    },
+    {
+      "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-10",
+      "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm"
+    },
     {
       "title": "Commission welcomes political agreement to strengthen the control of drug precursors in the EU",
       "source": "European Commission",
@@ -71,20 +85,6 @@
       "country": "EU",
       "date": "2026-12-03",
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-launches-passenger-survey-ethics-ai-aviation"
-    },
-    {
-      "title": "Members exchange experiences on fossil fuel subsidy reform, discuss future work",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-12-03",
-      "url": "https://www.wto.org/english/news_e/news26_e/ffsr_03dec26_577_e.htm"
-    },
-    {
-      "title": "Commission welcomes political agreement on the strengthening of the Carbon Border Adjustment Mechanism",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-12-01",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2634"
     }
   ]
 }
