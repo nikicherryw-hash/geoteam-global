@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:07:10.872876Z",
+  "generated_at": "2026-12-17T20:35:06.052921Z",
   "mode": "automatic_rss",
   "items": [
     {
@@ -52,6 +52,13 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2846"
     },
     {
+      "title": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-16",
+      "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm"
+    },
+    {
       "title": "Trade Policy Review: United States of America",
       "source": "WTO",
       "country": "UN",
@@ -78,13 +85,6 @@
       "country": "UN",
       "date": "2026-12-14",
       "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm"
-    },
-    {
-      "title": "EASA Management Board appoints new members to the Board of Appeal",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-11",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-management-board-appoints-new-members-board-appeal"
     }
   ]
 }
