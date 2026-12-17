@@ -1,7 +1,42 @@
 {
-  "generated_at": "2026-12-17T05:55:54.928578Z",
+  "generated_at": "2026-12-17T15:07:10.872876Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "New vacancy published: Production Organisation Expert",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-17",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert"
+    },
+    {
+      "title": "New vacancy published: IT Officer - Artificial Intelligence",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-17",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence"
+    },
+    {
+      "title": "New vacancy published: API & Integration Expert",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-17",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-api-integration-expert"
+    },
+    {
+      "title": "New vacancy published: Data Governance Officer",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-17",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-data-governance-officer"
+    },
+    {
+      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-17",
+      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
+    },
     {
       "title": "Stakeholder Survey on Higher Airspace Operations (HAO): Safety, Sustainability and Cybersecurity",
       "source": "EASA",
@@ -50,41 +85,6 @@
       "country": "EU",
       "date": "2026-12-11",
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/easa-management-board-appoints-new-members-board-appeal"
-    },
-    {
-      "title": "IATA and EASA Share Lithium Battery Safety Tips for Christmas Travellers",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-11",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/press-releases/iata-and-easa-share-lithium-battery-safety-tips-christmas-travellers"
-    },
-    {
-      "title": "Commission welcomes Council agreement on the recast of the Directive on Administrative Cooperation (DAC)",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-12-11",
-      "url": "https://taxation-customs.ec.europa.eu/news/commission-welcomes-council-agreement-recast-directive-administrative-cooperation-dac-2026-12-11_en"
-    },
-    {
-      "title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-12-11",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
-    },
-    {
-      "title": "Members address WTO reform, ongoing negotiations at year-end General Council",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-12-11",
-      "url": "https://www.wto.org/english/news_e/news26_e/gc_11dec26_586_e.htm"
-    },
-    {
-      "title": "Barometer signals resilient goods trade through the end of 2026",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-12-11",
-      "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm"
     }
   ]
 }
