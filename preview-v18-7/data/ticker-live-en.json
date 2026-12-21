@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-21T05:44:15.914772Z",
+  "generated_at": "2026-12-21T17:56:17.010135Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-21",
+      "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm"
+    },
     {
       "title": "EASA publishes report analysing book and claim approaches for sustainable aviation fuel in the EU",
       "source": "EASA",
@@ -78,13 +85,6 @@
       "country": "EU",
       "date": "2026-12-16",
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/stakeholder-survey-higher-airspace-operations-hao-safety-sustainability-and-cybersecurity"
-    },
-    {
-      "title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-12-16",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2846"
     }
   ]
 }
