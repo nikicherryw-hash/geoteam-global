@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-21T17:56:17.010135Z",
+  "generated_at": "2026-12-22T02:10:46.829550Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "New agreement between the EU and Türkiye enters into force on 1 January 2027",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-21",
+      "url": "https://taxation-customs.ec.europa.eu/news/new-agreement-between-eu-and-turkiye-enters-force-1-january-2027-2026-12-21_en"
+    },
     {
       "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
       "source": "WTO",
@@ -78,13 +85,6 @@
       "country": "UN",
       "date": "2026-12-17",
       "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
-    },
-    {
-      "title": "Stakeholder Survey on Higher Airspace Operations (HAO): Safety, Sustainability and Cybersecurity",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-16",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/stakeholder-survey-higher-airspace-operations-hao-safety-sustainability-and-cybersecurity"
     }
   ]
 }
