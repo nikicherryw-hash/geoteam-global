@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:40:03.915374Z",
+  "generated_at": "2026-12-22T19:22:22.292112Z",
   "mode": "automatic_rss",
   "items": [
     {
@@ -10,11 +10,39 @@
       "url": "https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and"
     },
     {
+      "title": "CBAM Transitional Declarant Portal closes on 4 January 2027",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-22",
+      "url": "https://taxation-customs.ec.europa.eu/news/cbam-transitional-declarant-portal-closes-4-january-2027-2026-12-22_en"
+    },
+    {
+      "title": "EU-UK Trade and Cooperation Agreement (TCA)",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-22",
+      "url": "https://taxation-customs.ec.europa.eu/news/eu-uk-trade-and-cooperation-agreement-tca-2026-12-22_en"
+    },
+    {
+      "title": "Update on the derogation for fishery products granted to Cabo Verde",
+      "source": "European Commission",
+      "country": "EU",
+      "date": "2026-12-22",
+      "url": "https://taxation-customs.ec.europa.eu/news/update-derogation-fishery-products-granted-cabo-verde-2026-12-22_en"
+    },
+    {
       "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
       "source": "WTO",
       "country": "UN",
       "date": "2026-12-22",
       "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm"
+    },
+    {
+      "title": "Services domestic regulation disciplines enter into force for the Philippines",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-22",
+      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm"
     },
     {
       "title": "New agreement between the EU and Türkiye enters into force on 1 January 2027",
@@ -57,34 +85,6 @@
       "country": "EU",
       "date": "2026-12-18",
       "url": "https://taxation-customs.ec.europa.eu/news/sharing-knowledge-and-innovation-european-commission-conference-explores-ai-customs-education-2026-12-18_en"
-    },
-    {
-      "title": "CBAM Operator’s Emissions Report template is now available",
-      "source": "European Commission",
-      "country": "EU",
-      "date": "2026-12-18",
-      "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
-    },
-    {
-      "title": "France gives EUR 2.1 million to build trade capacity in developing economies, LDCs",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-12-18",
-      "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm"
-    },
-    {
-      "title": "New vacancy published: Production Organisation Expert",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-17",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert"
-    },
-    {
-      "title": "New vacancy published: IT Officer - Artificial Intelligence",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-17",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence"
     }
   ]
 }
