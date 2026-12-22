@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-22T02:10:46.829550Z",
+  "generated_at": "2026-12-22T11:40:03.915374Z",
   "mode": "automatic_rss",
   "items": [
+    {
+      "title": "EASA publishes new European Plan for Aviation Safety, strengthening the link between strategy, risks and actions",
+      "source": "EASA",
+      "country": "EU",
+      "date": "2026-12-22",
+      "url": "https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and"
+    },
+    {
+      "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-22",
+      "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm"
+    },
     {
       "title": "New agreement between the EU and Türkiye enters into force on 1 January 2027",
       "source": "European Commission",
@@ -52,6 +66,13 @@
       "url": "https://taxation-customs.ec.europa.eu/news/cbam-operators-emissions-report-template-now-available-2026-12-18_en"
     },
     {
+      "title": "France gives EUR 2.1 million to build trade capacity in developing economies, LDCs",
+      "source": "WTO",
+      "country": "UN",
+      "date": "2026-12-18",
+      "url": "https://www.wto.org/english/news_e/news26_e/stdf_18dec26_589_e.htm"
+    },
+    {
       "title": "New vacancy published: Production Organisation Expert",
       "source": "EASA",
       "country": "EU",
@@ -64,27 +85,6 @@
       "country": "EU",
       "date": "2026-12-17",
       "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence"
-    },
-    {
-      "title": "New vacancy published: API & Integration Expert",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-17",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-api-integration-expert"
-    },
-    {
-      "title": "New vacancy published: Data Governance Officer",
-      "source": "EASA",
-      "country": "EU",
-      "date": "2026-12-17",
-      "url": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-data-governance-officer"
-    },
-    {
-      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
-      "source": "WTO",
-      "country": "UN",
-      "date": "2026-12-17",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm"
     }
   ]
 }
